@@ -1,4 +1,4 @@
-<<[[Home|https://github.com/imakawa/imakawa.github.io/wiki/Home]]
+[[←Home|https://github.com/imakawa/imakawa.github.io/wiki/Home]]
 
 ### 20150719（日）
 
