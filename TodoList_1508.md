@@ -1,3 +1,5 @@
+[[←Home|https://github.com/imakawa/imakawa.github.io/wiki/Home]]
+
 ### 20150815（土）
 
 【todo】
